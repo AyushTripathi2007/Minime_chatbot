@@ -47,3 +47,9 @@ memory.py	Saving and loading facts
 Privacy and limits
 Saved facts, messages and voice clips are sent to Google. Do not share sensitive information.
 Built for one user: everyone using the same running app shares one memory.
+
+https://github.com/user-attachments/assets/1fb152e5-c233-4b11-8e01-1e8ad73043ea
+
+
+
+
