@@ -1,0 +1,6 @@
+memory.json
+__pycache__/
+venv/
+.env
+.streamlit/secrets.toml
+test_ai.py
